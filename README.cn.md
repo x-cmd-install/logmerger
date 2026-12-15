@@ -14,14 +14,14 @@ x install logmerger
 
 ## 代码洞察
 
-合计: **3,917** 行代码（覆盖前 5 种语言、共 **54** 个文件）。
+合计: **3,956** 行代码（覆盖前 5 种语言、共 **54** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 3,851 | 183 | 687 | 23 |
+| Python | 3,890 | 184 | 695 | 23 |
 | Toml | 53 | 0 | 8 | 1 |
 | Ini | 13 | 0 | 1 | 1 |
-| Markdown | 0 | 375 | 152 | 4 |
+| Markdown | 0 | 378 | 154 | 4 |
 | Text | 0 | 1,116 | 0 | 25 |
 
 ## OpenSSF Scorecard 评分
@@ -41,35 +41,35 @@ x install logmerger
 
 ## 发布
 
-- **最新版本**: `v0.13.0` (2025-11-15)
-- **最近提交**: 2026-12-14
+- **最新版本**: `v0.14.0` (2026-12-15)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 259 · **Fork**: 13 · **开放 issue**: 33 · **贡献者**: 5
+- **Star**: 259 · **Fork**: 13 · **开放 issue**: 33 · **贡献者**: 6
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 6 · **开放 PR**: 1 · **已关闭 issue**: 29 · **开放 issue**: 4 · **提交数**: 198
+- **发布数**: 15 · **已合并 PR**: 7 · **开放 PR**: 1 · **已关闭 issue**: 29 · **开放 issue**: 4 · **提交数**: 202
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 0 | 5 |
-| 90d | 2026-09-15 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last180d | 2026-06-17 | 0 | 0 | 1 | 0 | 0 | 5 |
-| 360d | 2025-12-19 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last720d | 2024-12-24 | 3 | 2 | 1 | 3 | 0 | 42 |
+| 30d | 2026-11-15 | 1 | 1 | 1 | 0 | 0 | 8 |
+| last60d | 2026-10-16 | 1 | 1 | 1 | 0 | 0 | 8 |
+| 90d | 2026-09-16 | 1 | 1 | 1 | 0 | 0 | 8 |
+| last180d | 2026-06-18 | 1 | 1 | 1 | 0 | 0 | 8 |
+| 360d | 2025-12-20 | 1 | 1 | 1 | 0 | 0 | 8 |
+| last720d | 2024-12-25 | 4 | 3 | 1 | 3 | 0 | 46 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [logmerger-0.13.0-py3-none-any.whl](https://github.com/ptmcg/logmerger/releases/download/v0.13.0/logmerger-0.13.0-py3-none-any.whl) | 32.1 KiB | `other` |
-| [logmerger-0.13.0.tar.gz](https://github.com/ptmcg/logmerger/releases/download/v0.13.0/logmerger-0.13.0.tar.gz) | 34.0 KiB | `native/unknown` |
+| [logmerger-0.14.0-py3-none-any.whl](https://github.com/ptmcg/logmerger/releases/download/v0.14.0/logmerger-0.14.0-py3-none-any.whl) | 40.8 KiB | `other` |
+| [logmerger-0.14.0.tar.gz](https://github.com/ptmcg/logmerger/releases/download/v0.14.0/logmerger-0.14.0.tar.gz) | 47.9 KiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ logmerger 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:46:38Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T19:38:55Z._
