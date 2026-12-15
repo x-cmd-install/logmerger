@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/ptmcg/logmerger/releases/262661898",
-  "assets_url": "https://api.github.com/repos/ptmcg/logmerger/releases/262661898/assets",
-  "upload_url": "https://uploads.github.com/repos/ptmcg/logmerger/releases/262661898/assets{?name,label}",
-  "html_url": "https://github.com/ptmcg/logmerger/releases/tag/v0.13.0",
-  "id": 262661898,
+  "url": "https://api.github.com/repos/ptmcg/logmerger/releases/482720835",
+  "assets_url": "https://api.github.com/repos/ptmcg/logmerger/releases/482720835/assets",
+  "upload_url": "https://uploads.github.com/repos/ptmcg/logmerger/releases/482720835/assets{?name,label}",
+  "html_url": "https://github.com/ptmcg/logmerger/releases/tag/v0.14.0",
+  "id": 482720835,
   "author": {
     "login": "ptmcg",
     "id": 383875,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOJg6coM4Pp-cK",
-  "tag_name": "v0.13.0",
+  "node_id": "RE_kwDOJg6coM4cxbxD",
+  "tag_name": "v0.14.0",
   "target_commitish": "main",
-  "name": "logmerger 0.13.0",
+  "name": "logmerger 0.14.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2025-11-15T11:32:17Z",
-  "updated_at": "2025-11-15T11:38:56Z",
-  "published_at": "2025-11-15T11:38:56Z",
+  "created_at": "2026-12-15T04:48:08Z",
+  "updated_at": "2026-12-15T05:26:47Z",
+  "published_at": "2026-12-15T05:26:47Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/ptmcg/logmerger/releases/assets/316750251",
-      "id": 316750251,
-      "node_id": "RA_kwDOJg6coM4S4Tmr",
-      "name": "logmerger-0.13.0-py3-none-any.whl",
+      "url": "https://api.github.com/repos/ptmcg/logmerger/releases/assets/883465120",
+      "id": 883465120,
+      "node_id": "RA_kwDOJg6coM40qJug",
+      "name": "logmerger-0.14.0-py3-none-any.whl",
       "label": null,
       "uploader": {
         "login": "ptmcg",
@@ -65,18 +65,18 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 32913,
-      "digest": "sha256:a50dc80c64906a731dc500048ab4a2e31b65b61d1fc1db4181fbb0e0c2427f48",
-      "download_count": 8,
-      "created_at": "2025-11-15T11:38:48Z",
-      "updated_at": "2025-11-15T11:38:48Z",
-      "browser_download_url": "https://github.com/ptmcg/logmerger/releases/download/v0.13.0/logmerger-0.13.0-py3-none-any.whl"
+      "size": 41738,
+      "digest": "sha256:02b24ae71eff9c47b1f87bf990e4445c291f446ae333cc7596b350023a861571",
+      "download_count": 1,
+      "created_at": "2026-12-15T05:26:36Z",
+      "updated_at": "2026-12-15T05:26:36Z",
+      "browser_download_url": "https://github.com/ptmcg/logmerger/releases/download/v0.14.0/logmerger-0.14.0-py3-none-any.whl"
     },
     {
-      "url": "https://api.github.com/repos/ptmcg/logmerger/releases/assets/316750250",
-      "id": 316750250,
-      "node_id": "RA_kwDOJg6coM4S4Tmq",
-      "name": "logmerger-0.13.0.tar.gz",
+      "url": "https://api.github.com/repos/ptmcg/logmerger/releases/assets/883465089",
+      "id": 883465089,
+      "node_id": "RA_kwDOJg6coM40qJuB",
+      "name": "logmerger-0.14.0.tar.gz",
       "label": null,
       "uploader": {
         "login": "ptmcg",
@@ -101,16 +101,16 @@
       },
       "content_type": "application/x-gzip",
       "state": "uploaded",
-      "size": 34819,
-      "digest": "sha256:66e97e0db2bda2d97022bb8d730bed730ed8b6b8a0b60e4e70bfe3c2278ecc04",
-      "download_count": 12,
-      "created_at": "2025-11-15T11:38:47Z",
-      "updated_at": "2025-11-15T11:38:48Z",
-      "browser_download_url": "https://github.com/ptmcg/logmerger/releases/download/v0.13.0/logmerger-0.13.0.tar.gz"
+      "size": 49091,
+      "digest": "sha256:e6b77e4c31aa02b50d81dfc61559d4b27fb0343db059035d31255ef4bc4dd836",
+      "download_count": 1,
+      "created_at": "2026-12-15T05:26:35Z",
+      "updated_at": "2026-12-15T05:26:36Z",
+      "browser_download_url": "https://github.com/ptmcg/logmerger/releases/download/v0.14.0/logmerger-0.14.0.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/ptmcg/logmerger/tarball/v0.13.0",
-  "zipball_url": "https://api.github.com/repos/ptmcg/logmerger/zipball/v0.13.0",
-  "body": "### Added\r\n\r\n- Added progress indicator when displaying data for large data files.\r\n\r\n- Added \"I\" key binding to display information about the input log files.\r\n\r\n- The \"go to line\" function now accepts 0 or 1 to go to the first line.\r\n\r\n### Changed\r\n\r\n- logmerger 0.13 drops support for Python 3.9, as it makes use of features added in Python 3.10\r\n\r\n- Used batched terminal updates for displaying table data, greatly  improving performance when displaying large data sets.\r\n\r\n- Second performance improvement when displaying line numbers using the  `--line_numbers` option, by pre-padding the values with spaces instead of using textual's automatic column resizing.\r\n\r\n- Changed linear search for inserting out-of-order log lines to use binary search using the `bisect` module.\r\n\r\n- Timestamp parsers that matched on milliseconds with 3 decimal places only now match on timestamps with 1-6 decimal places.",
-  "discussion_url": "https://github.com/ptmcg/logmerger/discussions/54"
+  "tarball_url": "https://api.github.com/repos/ptmcg/logmerger/tarball/v0.14.0",
+  "zipball_url": "https://api.github.com/repos/ptmcg/logmerger/zipball/v0.14.0",
+  "body": "### Added\r\n\r\n- EXPERIMENTAL: add support for live tail of a single log file.\r\n\r\n### Changed\r\n\r\n- Removed dynamic use of unsupported `orjson` package. `logmerger` now always uses the stdlib `json` module.\r\n\r\n- Optimized file reading by defining a custom storage class instead of using dicts.\r\n\r\n### Fixed\r\n\r\n- Fixed bug during reading input when duplicate timestamp rows cause dropping of following log lines.",
+  "discussion_url": "https://github.com/ptmcg/logmerger/discussions/56"
 }
