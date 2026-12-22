@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 41738,
       "digest": "sha256:02b24ae71eff9c47b1f87bf990e4445c291f446ae333cc7596b350023a861571",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-15T05:26:36Z",
       "updated_at": "2026-12-15T05:26:36Z",
       "browser_download_url": "https://github.com/ptmcg/logmerger/releases/download/v0.14.0/logmerger-0.14.0-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 49091,
       "digest": "sha256:e6b77e4c31aa02b50d81dfc61559d4b27fb0343db059035d31255ef4bc4dd836",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-15T05:26:35Z",
       "updated_at": "2026-12-15T05:26:36Z",
       "browser_download_url": "https://github.com/ptmcg/logmerger/releases/download/v0.14.0/logmerger-0.14.0.tar.gz"
