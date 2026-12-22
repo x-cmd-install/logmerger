@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 1 | 1 | 0 | 0 | 8 |
-| last60d | 2026-10-22 | 1 | 1 | 1 | 0 | 0 | 8 |
-| 90d | 2026-09-22 | 1 | 1 | 1 | 0 | 0 | 8 |
-| last180d | 2026-06-24 | 1 | 1 | 1 | 0 | 0 | 8 |
-| 360d | 2025-12-26 | 1 | 1 | 1 | 0 | 0 | 8 |
-| last720d | 2024-12-31 | 4 | 3 | 1 | 3 | 0 | 46 |
+| 30d | 2026-11-22 | 1 | 1 | 1 | 0 | 0 | 8 |
+| last60d | 2026-10-23 | 1 | 1 | 1 | 0 | 0 | 8 |
+| 90d | 2026-09-23 | 1 | 1 | 1 | 0 | 0 | 8 |
+| last180d | 2026-06-25 | 1 | 1 | 1 | 0 | 0 | 8 |
+| 360d | 2025-12-27 | 1 | 1 | 1 | 0 | 0 | 8 |
+| last720d | 2025-01-01 | 4 | 3 | 1 | 3 | 0 | 46 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for logmerger lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:46:08Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:17:32Z._
